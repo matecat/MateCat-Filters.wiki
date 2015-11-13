@@ -4,9 +4,7 @@
 
 With MateCAT Filters you can easily extract all the translatable contents of any file in a convenient XML compliant with the XLIFF standard.
 
-Then you can put the translation inside the XML and use again MateCAT Filters to have back the original file with all the contents translated.
-
-Convert any file to a XLIFF containing all the translatable contents, then convert the XLIFF back to the original format with the translated contents.
+Put the translated contents in the XML and use again MateCAT Filters to have back the original file perfectly translated.
 
 Fast, reliable and scalable, running everyday inside MateCAT, the popular open-source CAT tool.
 
@@ -15,7 +13,7 @@ Fast, reliable and scalable, running everyday inside MateCAT, the popular open-s
 #### 58 formats supported
 
 32 formats supported directly + 26 supported using the MateCAT Win Converter
-See the [full list]() in the Wiki.
+See the [full list](Supported-file-formats) in the Wiki.
 
 #### Advanced segmentation
 
