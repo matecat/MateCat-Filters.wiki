@@ -11,11 +11,11 @@ The returned value is always a JSON.
     -F 'documentContent=@source.docx' \
     -F 'sourceLocale=en-GB' \
     -F 'targetLocale=it-IT'
-    {
-      "filename":"source.docx.xlf",
+  {
+    "filename":"source.docx.xlf",
     "xliffContent":"<?xml version=\"1.0\" encoding=\"UTF-8\"...
-      "isSuccess":true
-    }
+    "isSuccess":true
+  }
 
 #### Input params
 
