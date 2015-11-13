@@ -7,15 +7,15 @@ The returned value is always a JSON.
 
 #### Example:
 
-  $ curl 'http://localhost:8732/AutomationService/original2xliff' \
-    -F 'documentContent=@source.docx' \
-    -F 'sourceLocale=en-GB' \
-    -F 'targetLocale=it-IT'
-  {
-    "filename":"source.docx.xlf",
-    "xliffContent":"<?xml version=\"1.0\" encoding=\"UTF-8\"...
-    "isSuccess":true
-  }
+    $ curl 'http://localhost:8732/AutomationService/original2xliff' \
+      -F 'documentContent=@source.docx' \
+      -F 'sourceLocale=en-GB' \
+      -F 'targetLocale=it-IT'
+    {
+      "filename":"source.docx.xlf",
+      "xliffContent":"<?xml version=\"1.0\" encoding=\"UTF-8\"...
+      "isSuccess":true
+    }
 
 #### Input params
 
@@ -39,11 +39,11 @@ The returned value is always a JSON.
 
 #### Example:
 
-  $ curl 'http://localhost:8732/AutomationService/xliff2original' \
-    -F 'xliffContent=@source.docx.xlf'
+    $ curl 'http://localhost:8732/AutomationService/xliff2original' \
+      -F 'xliffContent=@source.docx.xlf'
     {
       "filename":"source.out.docx",
-    "documentContent":"lbnRfVHlwZXNdLnhtbLWUy2rDMBBF94...
+      "documentContent":"lbnRfVHlwZXNdLnhtbLWUy2rDMBBF94...
       "isSuccess":true
     }
 
@@ -67,11 +67,11 @@ The returned value is always a JSON.
 
 #### Example:
 
-  $ curl 'http://localhost:8732/AutomationService/xliff2source' \
-    -F 'xliffContent=@source.docx.xlf'
+    $ curl 'http://localhost:8732/AutomationService/xliff2source' \
+      -F 'xliffContent=@source.docx.xlf'
     {
       "filename":"source.docx",
-    "documentContent":"UEsDBBQACAgIAM94akcAAAAAAAAA...
+      "documentContent":"UEsDBBQACAgIAM94akcAAAAAAAAA...
       "isSuccess":true
     }
 
@@ -95,7 +95,7 @@ The returned value is always a JSON.
 
 This endpoint just "pings" the server. Example:
 
-  $ curl 'http://localhost:8732/test'
+    $ curl 'http://localhost:8732/test'
     Server on
 
 
