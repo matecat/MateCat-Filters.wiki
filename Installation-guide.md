@@ -1,34 +1,24 @@
-<img src="http://i.imgur.com/4I1uX0a.png">
+### Getting started
 
-# MateCAT Filters: convert any file to XLIFF and back
+You can run MateCAT filters either on Unix or Windows.
 
-With MateCAT Filters you can easily extract all the translatable contents of any file in a convenient XML compliant with the XLIFF standard.
+Ensure to have the latest [Java](http://java.com/) installed on your system.
 
-Put the translated contents in the XML and use again MateCAT Filters to have back the original file perfectly translated.
+**Optional**: If you want to handle legacy Microsoft Office formats, PDFs and scanned documents you need also a [MateCAT Win Converter]() instance running and reachable via network.
 
-Fast, reliable and scalable, running everyday inside MateCAT, the popular open-source CAT tool.
+Download the latest MateCAT Filters release and extract the files somewhere, then run `server` on Unix or `server.bat` in Windows.
 
-## Main features
+*Et voilà*, your instance is up and running!
 
-#### 58 formats supported
+To test if it works, open your browser and navigate to [http://localhost:8732](http://localhost:8732). You should see a nice interface that make it easy to manually convert files through the service.
+You can also call the test endpoint running `$ curl localhost:8732/test` and checking it returns `Server on`.
 
-32 formats supported directly + 26 supported using the MateCAT Win Converter
-See the [full list]() in the Wiki.
+### Customizing configuration
 
-#### Advanced segmentation
+The default configuration is stored in the `config.properties` file in this repo. 
 
-Using the Unicode ICU Library, MateCAT Filters implement the rules defined by the Unicode consortium to properly split sentences in every language. On top of this we also added a set of rules specifically designed for the CATs world.
+Copy it in the folder where you extracted the build and customize it. If you launch the run scripts with a `config.properties` in their same folder, the default configuration will be overridden.
 
-#### Fast and scalable
+### Using the API
 
-Written in Java using Jetty and Okapi Framework. Efficient, multi-threaded and stateless.
-
-
-## Getting started
-
-To use MateCAT Filters you can:
-
-* Use the [API as-a-service](https://market.mashape.com/translated/matecat-filters) using our infrastructure, the same we use for MateCAT (through [Mashape](https://market.mashape.com/translated/matecat-filters)
-* Create your personal instance (read the [how-to](Installation-guide) in the wiki)
-
-Navigate [the wiki]() to know everything about MateCAT Filters, for example [how to use the API]().
+Read the [full guide](API-Documentation) in the wiki.
