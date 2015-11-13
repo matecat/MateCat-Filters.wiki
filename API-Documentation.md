@@ -3,9 +3,9 @@ All the endpoints accept data as POST calls with Content-Type multipart/form-dat
 The returned value is always a JSON.
 
 
-## POST /AutomationService/original2xliff
+### POST /AutomationService/original2xliff
 
-### Example:
+#### Example:
 
 	$ curl 'http://localhost:8732/AutomationService/original2xliff' \
 	  -F 'documentContent=@source.docx' \
