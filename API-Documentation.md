@@ -17,7 +17,7 @@ The returned value is always a JSON.
       "isSuccess":true
     }
 
-### Input params
+#### Input params
 
 | Param | Description |
 | --- | --- |
@@ -25,7 +25,7 @@ The returned value is always a JSON.
 | sourceLocale | The source language of the file in ISO 639 format |
 | sourceLocale | The target language of the file in ISO 639 format |
 
-### Output fields
+#### Output fields
 
 | Field | Description |
 | --- | --- |
@@ -35,9 +35,9 @@ The returned value is always a JSON.
 | errorMessage | A description of the exception encountered; returned only if *isSuccess* is false |
 
 
-## POST /AutomationService/xliff2original
+### POST /AutomationService/xliff2original
 
-### Example:
+#### Example:
 
 	$ curl 'http://localhost:8732/AutomationService/xliff2original' \
 	  -F 'xliffContent=@source.docx.xlf'
@@ -47,13 +47,13 @@ The returned value is always a JSON.
       "isSuccess":true
     }
 
-### Input params
+#### Input params
 
 | Param | Description |
 | --- | --- |
 | xliffContent | The binary content of the XLIFF file |
 
-### Output fields
+#### Output fields
 
 | Field | Description |
 | --- | --- |
@@ -63,9 +63,9 @@ The returned value is always a JSON.
 | errorMessage | A description of the exception encountered; returned only if *isSuccess* is false |
 
 
-## POST /AutomationService/xliff2source
+### POST /AutomationService/xliff2source
 
-### Example:
+#### Example:
 
 	$ curl 'http://localhost:8732/AutomationService/xliff2source' \
 	  -F 'xliffContent=@source.docx.xlf'
@@ -75,13 +75,13 @@ The returned value is always a JSON.
       "isSuccess":true
     }
 
-### Input params
+#### Input params
 
 | Param | Description |
 | --- | --- |
 | xliffContent | The binary content of the XLIFF file |
 
-### Output fields
+#### Output fields
 
 | Field | Description |
 | --- | --- |
@@ -91,7 +91,7 @@ The returned value is always a JSON.
 | errorMessage | A description of the exception encountered; returned only if *isSuccess* is false |
 
 
-## POST /test
+### POST /test
 
 This endpoint just "pings" the server. Example:
 
@@ -99,7 +99,7 @@ This endpoint just "pings" the server. Example:
     Server on
 
 
-## Notes on the XLIFFs produced by MateCAT Filters
+### Notes on the XLIFFs produced by MateCAT Filters
 
 The XLIFF produced by MateCAT Filters are fully compliant with the [XLIFF 1.2 specification](http://docs.oasis-open.org/xliff/xliff-core/xliff-core.html).
 
