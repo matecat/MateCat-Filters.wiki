@@ -31,6 +31,6 @@ Written in Java using Jetty and Okapi Framework. Efficient, multi-threaded and s
 To use MateCAT Filters you can:
 
 * Use the [API as-a-service](https://market.mashape.com/translated/matecat-filters) using our infrastructure, the same we use for MateCAT (through [Mashape](https://market.mashape.com/translated/matecat-filters)
-* Create your personal instance (read the [how-to]() in the wiki)
+* Create your personal instance (read the [how-to](Installation-guide) in the wiki)
 
-Navigate [the wiki]() to know everything about MateCAT Filters, for example [how to use the API]().
+Navigate the wiki to know everything about MateCAT Filters, for example [how to use the API](API-Documentation).
