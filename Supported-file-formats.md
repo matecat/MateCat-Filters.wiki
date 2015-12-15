@@ -1,4 +1,4 @@
-### Formats supported directly
+### Directly supported formats
 
 * Microsoft Office
   * DOCX
@@ -46,6 +46,8 @@
   * WIX
 
 ### Formats supported using MateCAT Win Converter
+
+[MateCAT Win Converter](https://github.com/matecat/MateCat-Win-Converter) transforms some filetypes in formats directly supported by MateCat Filters, using some external commercial dependencies. It uses Microsoft Office to convert old legacy Office formats to the new Office Open XML, Nuance OCR SDK to convert images in DOCX, and [CloudConvert](https://cloudconvert.com/) to convert PDF to DOCX. See the [dedicated repository](https://github.com/matecat/MateCat-Win-Converter) for more info.
 
 * Microsoft Office
   * DOC
