@@ -10,8 +10,8 @@ First ensure to have the Okapi code installed in your local Maven repository.
 
 Then:
 
-	$ git clone git@github.com:matecat/MateCAT-filters.git
-	$ cd MateCAT-filters/
+	$ git clone git@github.com:matecat/MateCat-Filters.git
+	$ cd MateCat-Filters/
 	$ mvn clean compile package
 
 Give a look to the default configuration in the `config.properties` file and adapt it to your needs.
