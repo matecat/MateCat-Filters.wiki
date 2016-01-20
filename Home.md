@@ -1,4 +1,4 @@
-<img src="http://i.imgur.com/4I1uX0a.png">
+<p align="center"><img src="http://i.imgur.com/J8FSuWi.png"></p>
 
 **Welcome to the MateCat Filters wiki!**
 
