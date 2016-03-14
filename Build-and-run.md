@@ -1,18 +1,26 @@
-To build this project you need Maven.
+To build this project you need Java 8 and Maven.
 
-First ensure to have the Okapi code installed in your local Maven repository.
+First ensure to have the Okapi code in the MateCat branch installed in your local Maven repository.
 
 	$ git clone https://bitbucket.org/okapiframework/okapi.git
 	$ cd okapi/
-	$ mvn clean compile install
+	$ git checkout matecat
+	$ mvn clean install -DskipTests=true
 
 **Optional**: in *pom.xml* you can find the exact Okapi commit we are using in our production builds. If you want to use it, checkout before installing Okapi in Maven.
 
 Then:
 
-	$ git clone git@github.com:matecat/MateCat-Filters.git
+	$ git clone https://github.com/matecat/MateCat-Filters.git
 	$ cd MateCat-Filters/
-	$ mvn clean compile package
+	$ mvn clean package -DskipTests=true
+
+With instructions above you have built the `filters-1.1.3.jar`, that you can find in the `target` folder.
+You can run it just typing:
+
+	$ cd target
+	$ cp ../src/main/resources/config.sample.properties config.properties
+	$ java -cp ".:filters-1.1.3.jar" com.matecat.converter.Main
 
 Give a look to the default configuration in the `config.properties` file and adapt it to your needs.
 
