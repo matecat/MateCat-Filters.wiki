@@ -15,8 +15,8 @@ Then:
 	$ cd MateCat-Filters/
 	$ mvn clean package -DskipTests=true
 
-With instructions above you have built the `filters-1.1.3.jar`, that you can find in the `target` folder.
-You can run it just typing:
+With instructions above you have built the `filters-1.1.3.jar` in the `target` folder.
+To run it just type:
 
 	$ cd target
 	$ cp ../src/main/resources/config.sample.properties config.properties
