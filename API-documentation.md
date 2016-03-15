@@ -24,6 +24,7 @@ The returned value is always a JSON.
 | documentContent | The binary content of the source file |
 | sourceLocale | The source language of the file in ISO 639 format |
 | sourceLocale | The target language of the file in ISO 639 format |
+| segmentation | Optional custom segmentation rules file (see the `custom-segmentation-folder` parameter in `config.sample.properties`) |
 
 #### Output fields
 
