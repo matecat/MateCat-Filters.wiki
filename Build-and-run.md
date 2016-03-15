@@ -24,6 +24,6 @@ To run it just type:
 
 Give a look to the default configuration in the `config.properties` file and adapt it to your needs.
 
-**Optional**: you need the [MateCAT Win Converter](https://github.com/matecat/MateCat-Win-Converter) to handle legacy Microsoft Office formats, PDFs and scanned documents. In the configuration file you can specify the location of the running instance or disable it.
+**Optional**: you need the [MateCat Win Converter](https://github.com/matecat/MateCat-Win-Converter) to handle legacy Microsoft Office formats, PDFs and scanned documents. In the configuration file you can specify the location of the running instance or disable it.
 
 While the MateCat Filters server is running navigate with your browser to [http://localhost:8732](http://localhost:8732) (match the port number with the one in `config.properties`) to use a handy interface to manually convert files.
