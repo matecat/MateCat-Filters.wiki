@@ -23,7 +23,7 @@ The returned value is always a JSON.
 | --- | --- |
 | documentContent | The binary content of the source file |
 | sourceLocale | The source language of the file in ISO 639 format |
-| sourceLocale | The target language of the file in ISO 639 format |
+| targetLocale | The target language of the file in ISO 639 format |
 | segmentation | Optional custom segmentation rules file (see the `custom-segmentation-folder` parameter in `config.sample.properties`) |
 
 #### Output fields
@@ -80,7 +80,7 @@ The returned value is always a JSON.
 
 | Param | Description |
 | --- | --- |
-| xliffContent | The binary content of the XLIFF file |
+| file | The binary content of the XLIFF file |
 
 #### Output fields
 
@@ -92,7 +92,7 @@ The returned value is always a JSON.
 | errorMessage | A description of the exception encountered; returned only if *isSuccess* is false |
 
 
-### POST /test
+### GET /test
 
 This endpoint just "pings" the server. Example:
 
