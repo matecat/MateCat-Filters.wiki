@@ -22,6 +22,8 @@ To run it just type:
 	$ cp ../src/main/resources/config.sample.properties config.properties
 	$ java -cp ".:filters-1.1.4.jar" com.matecat.converter.Main
 
+**Note**: You should use ".;filters-1.1.4.jar" (notice the semicolon) if you are on Windows.
+
 Give a look to the default configuration in the `config.properties` file and adapt it to your needs.
 
 **Optional**: you need the [MateCat Win Converter](https://github.com/matecat/MateCat-Win-Converter) to handle legacy Microsoft Office formats, PDFs and scanned documents. In the configuration file you can specify the location of the running instance or disable it.
