@@ -20,7 +20,7 @@ To run it just type:
 
 	$ cd target
 	$ cp ../src/main/resources/config.sample.properties config.properties
-	$ java -cp ".:filters-1.1.3.jar" com.matecat.converter.Main
+	$ java -cp ".:filters-1.1.4.jar" com.matecat.converter.Main
 
 Give a look to the default configuration in the `config.properties` file and adapt it to your needs.
 
