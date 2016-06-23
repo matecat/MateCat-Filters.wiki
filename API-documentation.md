@@ -107,5 +107,5 @@ The XLIFF produced by MateCat Filters are fully compliant with the [XLIFF 1.2 sp
 The only peculiarity is in the first two `<file>` elements.
 The first `<file>` is used to carry the original document.
 The second `<file>` carries a *manifest* file with infos on the conversion steps performed.
-Both don't contain translation units, they just contain the binary data of the respecteve files encoded in Base64.
+Both don't contain translation units, they just contain the binary data of the respective files encoded in Base64.
 They are needed by MateCat Filters to properly convert the XLIFF back to the original format.
