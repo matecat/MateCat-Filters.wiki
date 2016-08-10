@@ -13,16 +13,16 @@ Then:
 
 	$ git clone https://github.com/matecat/MateCat-Filters.git
 	$ cd MateCat-Filters/
-	$ mvn clean package -DskipTests=true
+	$ mvn clean package
 
-With instructions above you have built the `filters-1.1.4.jar` in the `target` folder.
+With instructions above you have built the `filters-1.2.0.jar` in the `filters/target` folder.
 To run it just type:
 
-	$ cd target
+	$ cd filters/target
 	$ cp ../src/main/resources/config.sample.properties config.properties
-	$ java -cp ".:filters-1.1.4.jar" com.matecat.converter.Main
+	$ java -cp ".:filters-1.2.0.jar" com.matecat.converter.Main
 
-**Note**: You should use ".;filters-1.1.4.jar" (notice the semicolon) if you are on Windows.
+**Note**: You should use ".;filters-1.2.0.jar" (notice the semicolon) if you are on Windows.
 
 Give a look to the default configuration in the `config.properties` file and adapt it to your needs.
 
