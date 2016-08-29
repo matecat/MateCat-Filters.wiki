@@ -12,13 +12,13 @@ First ensure to have the Okapi code in the MateCat branch installed in your loca
 Then:
 
 	$ git clone https://github.com/matecat/MateCat-Filters.git
-	$ cd MateCat-Filters/
+	$ cd MateCat-Filters/filters
 	$ mvn clean package
 
 With instructions above you have built the `filters-1.2.0.jar` in the `filters/target` folder.
 To run it just type:
 
-	$ cd filters/target
+	$ cd target
 	$ cp ../src/main/resources/config.sample.properties config.properties
 	$ java -cp ".:filters-1.2.0.jar" com.matecat.converter.Main
 
