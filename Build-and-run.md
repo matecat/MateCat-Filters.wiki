@@ -1,11 +1,11 @@
 To build this project you need Java 8 and Maven.
 
-First go into the *pom.xml* file,  find the `<okapi.commit/>` tag and copy the hash contained.
+First go into the *pom.xml* file,  find the `<okapi.commit>` tag and copy the hash contained.
 Now you have to install the Okapi code in your local Maven repository. Pay attention to check out to the commit copied before.
 
 	$ git clone https://bitbucket.org/okapiframework/okapi.git
 	$ cd okapi/
-	$ git checkout <<okapi.commit>>
+	$ git checkout <okapi.commit>
 	$ mvn clean install -DskipTests
 
 Then:
